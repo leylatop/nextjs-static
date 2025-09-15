@@ -1,2 +1,0 @@
-# Link
-https://nextjs.org/learn/dashboard-app/adding-authentication

@@ -34,3 +34,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# theme configuration (optional - users can choose to commit their theme)
+# theme.json

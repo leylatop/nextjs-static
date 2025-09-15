@@ -1,15 +1,16 @@
-import '@/app/ui/global.css';
+import '@/app/ui/styles/global.css';
 import { inter } from '@/app/ui/fonts';
 import { Metadata } from 'next';
+import { HeadNav, FooterNav } from '@/app/ui/blocks';
 
 // Next.js 会自动将标题和元数据添加到应用程序中
 export const metadata: Metadata = {
   title: {
-    template: '%s | Acme Dashboard', // 使用 %s 来插入动态标题
-    default: 'Acme Dashboard',
+    template: '%s | ', // 使用 %s 来插入动态标题
+    default: '',
   },
-  description: 'The official Next.js Learn Dashboard built with App Router.',
-  metadataBase: new URL('https://next-learn-dashboard.vercel.sh'),
+  description: '',
+  // metadataBase: new URL(''),
 };
 export default function RootLayout({
   children,
@@ -18,7 +19,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${inter.className} antialiased`}>{children}</body>
+      <body className={`${inter.className} antialiased`}>
+        <HeadNav />
+        {children}
+        <FooterNav />
+      </body>
     </html>
   );
 }
